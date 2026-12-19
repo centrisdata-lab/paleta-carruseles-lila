@@ -85,16 +85,12 @@ button,.btn{font:500 15px/1.2 var(--mono);color:inherit;cursor:pointer}
 .note{font-size:16px;margin-top:36px;max-width:44em}
 .note a{color:var(--lila)}
 
-/* reglas */
-.ciruela{background:var(--ciruela);color:#fff}
-.ciruela ul{list-style:none;padding:0;margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(36px,6vw,88px)}
-.ciruela b{display:block;font-size:22px;font-weight:650;line-height:1.25;margin-bottom:4px}
 
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--tinta);color:#fff;font:500 15px/1.3 var(--mono);padding:14px 20px;border-radius:6px;box-shadow:0 0 0 2px #fff;opacity:0;pointer-events:none;transition:.18s;max-width:calc(100vw - 32px);width:max-content;text-align:center}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){#toast{transition:none}}
 @media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}.slide{width:min(100%,400px)}.sw article,.sw .w3{grid-column:span 3;min-height:260px}#base article:last-child{grid-column:1/-1}}
-@media(max-width:600px){.sw article,.sw .w3{grid-column:1/-1;min-height:210px}.fonts,.ciruela ul{grid-template-columns:minmax(0,1fr)}.row .btn{width:100%}.head .row{width:100%}}
+@media(max-width:600px){.sw article,.sw .w3{grid-column:1/-1;min-height:210px}.fonts{grid-template-columns:minmax(0,1fr)}.row .btn{width:100%}.head .row{width:100%}}
 </style>
 </head>
 <body>
@@ -148,15 +144,6 @@ button,.btn{font:500 15px/1.2 var(--mono);color:inherit;cursor:pointer}
   <p class="note">Para instalarlas, descomprime el archivo, abre los .ttf de la carpeta «static» y elige Instalar. Las dos son gratuitas, también para uso comercial, con licencia SIL Open Font License (<a href="fuentes/Fraunces-OFL.txt">Fraunces</a>, <a href="fuentes/JetBrainsMono-OFL.txt">JetBrains Mono</a>).</p>
 </div></section>
 
-<section class="band ciruela dark"><div class="in">
-  <h2>Cómo se aplican</h2>
-  <ul>
-    <li><b>Máximo 3 colores por pieza</b>Sin contar el fondo.</li>
-    <li><b>Marco lila de 3 px</b>A 40 px del borde y abierto en la esquina inferior derecha.</li>
-    <li><b>Márgenes de 80 px o más</b>Ningún texto se acerca más al borde.</li>
-    <li><b>Toda cifra lleva su fuente</b>Al pie, pequeña y en JetBrains Mono gris.</li>
-  </ul>
-</div></section>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
 
