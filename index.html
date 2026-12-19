@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Paleta de los carruseles</title>
+<meta name="description" content="Colores y tipografías de los carruseles: copia los códigos y descarga las fuentes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%236E5480'/%3E%3C/svg%3E">
+<link rel="preload" href="fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Fraunces;src:url(fuentes/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;font-style:italic;src:url(fuentes/fraunces-italic.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fuentes/jetbrainsmono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{color-scheme:light;--hueso:#FAF7F9;--lila:#6E5480;--claro:#E8E2EA;--medio:#D9CCE0;--ciruela:#3D2E47;--tinta:#2B2530;--rosa:#D98BA6;--rosaclaro:#F1DCE4;
+--serif:Fraunces,Georgia,serif;--mono:"JetBrains Mono",Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--hueso);color:var(--tinta);font:400 17px/1.55 var(--serif);font-optical-sizing:auto;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}
+h1,h2{font-weight:650;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,64px)}
+h2{font-size:clamp(30px,3.6vw,44px)}
+.band{padding:clamp(40px,6vw,84px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+.lead{max-width:36em;margin-top:16px}
+button,.btn{font:500 15px/1.2 var(--mono);color:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:2px solid var(--lila);border-radius:6px;background:none;color:var(--lila);text-decoration:none;text-align:center}
+.btn.full{background:var(--lila);color:#fff}
+.btn:hover{background:var(--ciruela);border-color:var(--ciruela);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.dark :focus-visible,.dark:focus-visible{outline-color:#fff}
+
+/* portada */
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(32px,6vw,88px);align-items:center}
+.slide{position:relative;aspect-ratio:4/5;background:var(--hueso);overflow:hidden;container-type:inline-size;box-shadow:0 1px 2px #3d2e4722,0 18px 44px #3d2e4726}
+.slide>*{position:absolute}
+.disc{width:62cqw;height:62cqw;border-radius:50%;background:var(--claro);right:-16cqw;top:-14cqw}
+.marco{inset:3.7cqw;width:92.6cqw;height:117.6cqw;overflow:visible}
+.slide .tag{left:8.5cqw;top:9cqw;font:500 max(2.7cqw,10px)/1 var(--mono);letter-spacing:.08em;color:var(--lila)}
+.num{left:7cqw;top:20cqw;font-weight:700;font-size:62cqw;line-height:1;letter-spacing:-.05em;color:var(--lila)}
+.tit{left:8.5cqw;top:88cqw;font-weight:650;font-size:9.6cqw;line-height:1.08;letter-spacing:-.015em}
+.tit i{display:block;color:var(--lila)}
+.des{right:7cqw;bottom:7.5cqw;font:500 max(2.7cqw,10px)/1 var(--mono);color:var(--lila)}
+
+/* colores */
+.sw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.sw article{grid-column:span 2;display:flex;flex-direction:column;justify-content:flex-end;min-height:270px;padding:24px max(20px,1.6vw) 18px}
+.sw .w3{grid-column:span 3;min-height:340px}
+.sw h3{font-size:24px;font-weight:650;line-height:1.15}
+.w3 h3{font-size:32px}
+.sw p{font-size:16px;line-height:1.4;margin:4px 0 14px;max-width:30em}
+.codes{display:flex;flex-wrap:wrap;gap:8px}
+.codes button{min-height:44px;padding:8px 14px;border:1.5px solid currentColor;border-radius:6px;background:none;font-size:14px}
+.codes .hex{font-size:17px;font-weight:700}
+.codes button:hover{background:var(--fg);color:var(--c)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 40px}
+.head .row{margin:0}
+
+/* fuentes */
+.fonts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,88px);margin-top:44px}
+.fonts section{display:flex;flex-direction:column}
+.big{font-size:clamp(50px,7vw,92px);line-height:1;height:1.15em;white-space:nowrap}
+.mono .big{font-family:var(--mono);font-weight:500;font-size:clamp(34px,4.9vw,62px);height:auto;min-height:clamp(58px,8.05vw,106px);display:flex;align-items:center;letter-spacing:-.04em}
+.abc{font-size:20px;line-height:1.5;margin:14px 0 18px;overflow-wrap:anywhere}
+.mono .abc{font-family:var(--mono);font-size:17px;line-height:1.75}
+.fonts h3{font-size:24px;font-weight:650}
+.fonts .btn{align-self:flex-start;margin-top:20px}
+.claro{background:var(--claro)}
+.note{font-size:16px;margin-top:36px;max-width:44em}
+.note a{color:var(--lila)}
+
+/* reglas */
+.ciruela{background:var(--ciruela);color:#fff}
+.ciruela ul{list-style:none;padding:0;margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(36px,6vw,88px)}
+.ciruela b{display:block;font-size:22px;font-weight:650;line-height:1.25;margin-bottom:4px}
+
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--tinta);color:#fff;font:500 15px/1.3 var(--mono);padding:14px 20px;border-radius:6px;box-shadow:0 0 0 2px #fff;opacity:0;pointer-events:none;transition:.18s;max-width:calc(100vw - 32px);width:max-content;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}.slide{width:min(100%,400px)}.sw article,.sw .w3{grid-column:span 3;min-height:260px}#base article:last-child{grid-column:1/-1}}
+@media(max-width:600px){.sw article,.sw .w3{grid-column:1/-1;min-height:210px}.fonts,.ciruela ul{grid-template-columns:minmax(0,1fr)}.row .btn{width:100%}.head .row{width:100%}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in top">
+  <div>
+    <h1>Paleta y tipografías de los carruseles</h1>
+    <p class="lead">Lila sobre fondo blanco. Toca cualquier código para copiarlo y descarga las dos fuentes para instalarlas en tu equipo.</p>
+    <div class="row">
+      <a class="btn full" href="#colores">Ver los colores</a>
+      <a class="btn" href="fuentes/Fraunces-y-JetBrainsMono.zip" download>Descargar las fuentes</a>
+    </div>
+  </div>
+  <div class="slide" role="img" aria-label="Ejemplo de slide: número grande en lila, titular casi negro, frase en itálica lila y marco abierto en la esquina inferior derecha">
+    <div class="disc"></div>
+    <svg class="marco" viewBox="0 0 1000 1270" fill="none" stroke="#6E5480" stroke-width="3.2" aria-hidden="true"><path d="M910 1270H0V0H1000V1200"/></svg>
+    <div class="tag">SLIDE DE EJEMPLO</div>
+    <div class="num">4:5</div>
+    <div class="tit">Una idea por slide<i>y mucho aire.</i></div>
+    <div class="des">Desliza →</div>
+  </div>
+</div></header>
+
+<main>
+<section id="colores">
+  <div class="band" style="padding-top:0;padding-bottom:32px"><div class="in head">
+    <div><h2>Colores principales</h2></div>
+    <div class="row"><button class="btn" id="copy-hex">Copiar todos los HEX</button><button class="btn" id="copy-css">Copiar como CSS</button></div>
+  </div></div>
+  <div class="sw" id="base"></div>
+  <div class="band" style="padding-bottom:32px"><div class="in">
+    <h2>Rosas, solo para ciertos temas</h2>
+    <p class="lead">Se usan únicamente en piezas sobre mujer, salud femenina o campañas rosa. En el resto de los carruseles no aparecen.</p>
+  </div></div>
+  <div class="sw" id="rosas"></div>
+</section>
+
+<section class="band claro" id="fuentes"><div class="in">
+  <h2>Tipografías</h2>
+  <div class="fonts">
+    <section>
+      <div class="big" style="font-weight:700">Frau<i style="color:var(--lila)">nces</i></div>
+      <p class="abc">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ abcdefghijklmnñopqrstuvwxyz áéíóú 0123456789 ¿? ¡! %</p>
+      <h3>Titulares y números grandes</h3>
+      <p>En seminegrita o negrita. La itálica en lila se reserva para la frase de acento.</p>
+      <a class="btn full" href="fuentes/Fraunces.zip" download>Descargar Fraunces</a>
+    </section>
+    <section class="mono">
+      <div class="big">JetBrains Mono</div>
+      <p class="abc">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ abcdefghijklmnñopqrstuvwxyz áéíóú 0123456789 → ·</p>
+      <h3>Etiquetas y textos pequeños</h3>
+      <p>Etiquetas en mayúsculas con espacio amplio entre letras, fuentes de los datos al pie y «Desliza →».</p>
+      <a class="btn full" href="fuentes/JetBrainsMono.zip" download>Descargar JetBrains Mono</a>
+    </section>
+  </div>
+  <p class="note">Para instalarlas, descomprime el archivo, abre los .ttf de la carpeta «static» y elige Instalar. Las dos son gratuitas, también para uso comercial, con licencia SIL Open Font License (<a href="fuentes/Fraunces-OFL.txt">Fraunces</a>, <a href="fuentes/JetBrainsMono-OFL.txt">JetBrains Mono</a>).</p>
+</div></section>
+
+<section class="band ciruela dark"><div class="in">
+  <h2>Cómo se aplican</h2>
+  <ul>
+    <li><b>Máximo 3 colores por slide</b>Sin contar el fondo.</li>
+    <li><b>Marco lila de 3 px</b>A 40 px del borde y abierto en la esquina inferior derecha.</li>
+    <li><b>Márgenes de 80 px o más</b>Ningún texto se acerca más al borde.</li>
+    <li><b>Toda cifra lleva su fuente</b>Al pie, pequeña y en JetBrains Mono gris.</li>
+  </ul>
+</div></section>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const INK='#2B2530',W='#FFFFFF';
+const base=[
+ ['Lila','#6E5480','Acento principal: números grandes, líneas, botones e itálicas.',W,'lila','w3'],
+ ['Blanco hueso','#FAF7F9','Fondo de todas las piezas, con un grano de papel sutil.',INK,'blanco-hueso','w3'],
+ ['Lila claro','#E8E2EA','Barras de fondo y formas suaves.',INK,'lila-claro',''],
+ ['Lila medio','#D9CCE0','Barras de fondo y formas suaves, un tono más fuerte.',INK,'lila-medio',''],
+ ['Ciruela','#3D2E47','Degradado sobre fotografías.',W,'ciruela',''],
+ ['Casi negro','#2B2530','Texto principal.',W,'casi-negro','w3'],
+ ['Blanco','#FFFFFF','Texto sobre fotos o sobre botones.',INK,'blanco','w3']];
+const rosas=[
+ ['Rosa empolvado','#D98BA6','Etiquetas tipo sticker, una palabra destacada e íconos de «no».',INK,'rosa-empolvado','w3'],
+ ['Rosa claro','#F1DCE4','Círculos suaves de fondo.',INK,'rosa-claro','w3']];
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)).join(', ');
+const card=([n,h,u,f,,w])=>`<article class="${w} ${f===W?'dark':''}" style="--c:${h};--fg:${f};background:${h};color:${f}"><h3>${n}</h3><p>${u}</p><div class="codes"><button class="hex" data-copy="${h}" aria-label="Copiar ${h}, ${n}">${h}</button><button data-copy="rgb(${rgb(h)})" aria-label="Copiar RGB de ${n}">RGB ${rgb(h)}</button></div></article>`;
+document.getElementById('base').innerHTML=base.map(card).join('');
+document.getElementById('rosas').innerHTML=rosas.map(card).join('');
+const toast=document.getElementById('toast');let timer;
+const say=t=>{toast.textContent=t;toast.classList.add('on');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('on'),1900)};
+const copy=async(text,msg)=>{
+  let ok=false;
+  try{await navigator.clipboard.writeText(text);ok=true}catch{
+    const a=document.createElement('textarea');a.value=text;a.style.cssText='position:fixed;top:0;opacity:0';document.body.append(a);a.select();
+    try{ok=document.execCommand('copy')}catch{}a.remove()}
+  say(ok?msg:'No se pudo copiar: '+text.split('\n')[0]);
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(b)copy(b.dataset.copy,'Copiado: '+b.dataset.copy)});
+const all=[...base,...rosas];
+document.getElementById('copy-hex').onclick=()=>copy(all.map(c=>c[0]+': '+c[1]).join('\n'),'Copiados los '+all.length+' colores');
+document.getElementById('copy-css').onclick=()=>copy(':root {\n'+all.map(c=>'  --'+c[4]+': '+c[1]+';').join('\n')+'\n}','Copiado como variables CSS');
+}
+</script>
+</body>
+</html>
